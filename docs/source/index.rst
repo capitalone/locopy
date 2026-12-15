@@ -12,7 +12,7 @@
    Basic Examples <examples>
    Common Recipes <recipes>
    Snowflake <snowflake>
-   IBM Db2 <db2>
+   Using Other DBAPI Drivers <dbapi_drivers>
    SQL Injection <sql_injection>
    Developer Instructions <developer>
 
