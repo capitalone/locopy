@@ -12,6 +12,7 @@
    Basic Examples <examples>
    Common Recipes <recipes>
    Snowflake <snowflake>
+   Using Other DBAPI Drivers <dbapi_drivers>
    SQL Injection <sql_injection>
    Developer Instructions <developer>
 
