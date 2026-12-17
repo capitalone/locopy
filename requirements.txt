@@ -28,7 +28,7 @@ python-dateutil==2.9.0.post0
     #   pandas
 pytz==2026.6
     # via pandas
-pyyaml==6.0.2
+pyyaml==6.0.5
     # via locopy (pyproject.toml)
 s3transfer==0.19.3
     # via boto3
