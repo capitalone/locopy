@@ -51,7 +51,7 @@ pyformat ``WHERE id = %(id)s``            mapping
 ``execute()`` commits by default
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-``Database.execute`` calls ``commit()`` on the connection after each statement, whatever the
+``Database.execute`` calls ``commit()`` on the connection at the end of each call, whatever the
 driver's own autocommit setting is. To group several statements into one transaction, pass
 ``commit=False`` and commit yourself:
 
