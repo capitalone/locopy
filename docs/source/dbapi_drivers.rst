@@ -102,8 +102,8 @@ Db2-specific notes:
   string. Connecting without a ``dsn`` raises a ``DBError``.
 * To connect over SSL, add ``SECURITY=SSL;`` to the ``dsn``.
 * ``ibm_db_dbi`` uses ``qmark`` placeholders (``?``), not ``%s``.
-* ``ibm_db_dbi`` has autocommit off by default. ``Database.execute`` commits after each
-  statement unless you pass ``commit=False``.
+* ``ibm_db_dbi`` has autocommit off by default. ``Database.execute`` commits at the end of each
+  call unless you pass ``commit=False``.
 * Db2 reports unquoted column names in upper case. locopy returns them in lowercase.
 
 Rows can also be read as dictionaries:
