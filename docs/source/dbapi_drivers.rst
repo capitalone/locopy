@@ -97,9 +97,9 @@ The values below are placeholders. Replace them with your own connection details
 Db2-specific notes:
 
 * ``ibm_db_dbi.connect`` requires a ``dsn`` argument. It can be a DSN alias or a full
-  ``KEY=VALUE;`` connection string. Connection details such as ``host``, ``port`` and
-  ``database`` must go inside the ``dsn``. Passing them as separate keyword arguments without a
-  ``dsn`` raises a ``TypeError``.
+  ``KEY=VALUE;`` connection string. ``port`` has no ``connect()`` keyword, so put it in the
+  ``dsn``. The ``host`` and ``database`` keywords are only merged into a ``KEY=VALUE;``
+  string. Connecting without a ``dsn`` raises a ``DBError``.
 * To connect over SSL, add ``SECURITY=SSL;`` to the ``dsn``.
 * ``ibm_db_dbi`` uses ``qmark`` placeholders (``?``), not ``%s``.
 * ``ibm_db_dbi`` has autocommit off by default. ``Database.execute`` commits after each
